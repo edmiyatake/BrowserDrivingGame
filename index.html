@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Racer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrapper">
+    <canvas id="canvas" width="800" height="600"></canvas>
+
+    <div id="hud">
+      <div id="score-display">
+        Score<br>
+        <span id="score-val">0</span>
+      </div>
+
+      <div id="stars">
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+      </div>
+      <div id="wanted-label">Wanted</div>
+
+      <div id="speedometer">
+        <div id="speed-val">0</div>
+        <div id="speed-unit">MPH</div>
+      </div>
+
+      <div id="boost-bar-wrap">
+        <div id="boost-label">Boost</div>
+        <div id="boost-bar-bg">
+          <div id="boost-bar"></div>
+        </div>
+      </div>
+
+      <div id="controls-hint">W/S &mdash; Drive &nbsp;|&nbsp; A/D &mdash; Steer &nbsp;|&nbsp; SPACE &mdash; Boost</div>
+    </div>
+
+    <div id="title-screen">
+      <div class="screen-title">City Racer</div>
+      <div class="screen-sub">Top-down street chaos</div>
+      <button class="start-btn" onclick="startGame()">Start Game</button>
+      <div class="key-hint">
+        <span>W</span> Drive &nbsp;
+        <span>A</span><span>D</span> Steer &nbsp;
+        <span>S</span> Brake &nbsp;
+        <span>SPACE</span> Boost
+      </div>
+    </div>
+
+    <div id="game-over-screen">
+      <div class="screen-title">Wasted</div>
+      <div class="screen-sub">You got busted</div>
+      <div id="final-score">Final Score <span id="final-score-val">0</span></div>
+      <br>
+      <button class="start-btn" onclick="startGame()">Try Again</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
